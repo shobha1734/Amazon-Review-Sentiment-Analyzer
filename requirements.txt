@@ -1,0 +1,7 @@
+streamlit
+transformers
+torch
+requests
+plotly
+pandas
+langdetect
