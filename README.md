@@ -56,6 +56,11 @@ Displays charts + Final Verdict instantly
 **What is DistilBERT?**
 A smaller, faster version of BERT (created by Google). Trained on all of Wikipedia. Understands full sentence context — not just individual words.
 
+### 🌍 Step 6 — Language Filtering
+DistilBERT only understands English. Non-English reviews would be misclassified.
+
+**Solution:** Used `langdetect` to automatically detect and skip non-English reviews.
+
 
 ### 🖥️ Step 6 — Web Application
 Built a full Streamlit web app with:
